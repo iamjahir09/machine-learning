@@ -1,0 +1,5 @@
+1. dataset
+2. preprocessing
+3. model building
+4. training
+5. deploy

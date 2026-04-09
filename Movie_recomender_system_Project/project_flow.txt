@@ -1,0 +1,5 @@
+1. start with data
+2. preprocessing the data
+3. building the ml model
+4. converting into website
+5. deploy

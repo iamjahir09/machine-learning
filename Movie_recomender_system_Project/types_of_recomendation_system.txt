@@ -1,0 +1,4 @@
+types :
+    1.content based - recomend based on similarity of content.here tags are created
+    2.collabarative filtering based - recomend content based on user interest
+    3.hybrid - combine both content and collabarative
